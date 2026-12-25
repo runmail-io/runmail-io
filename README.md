@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-logo-white.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-logo-black.png">
-    <img src="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-logo-black.png" alt="RunMail — Run your Mail" width="520">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-logo-white.png?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-logo-black.png?v=2">
+    <img src="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-logo-black.png?v=2" alt="RunMail — Run your Mail" width="520">
   </picture>
   <p><strong>Run your Mail.</strong></p>
   <p>Free, private email for everyone — your own <code>@runmail.io</code> address with modern webmail, calendar, contacts and files.</p>
@@ -43,18 +43,18 @@
 ## See it in action
 
 <p align="center">
-  <a href="https://runmail.io"><img src="assets/screenshot-home.png" alt="RunMail website — Email that works the way it should." width="612"></a><br>
+  <a href="https://runmail.io"><img src="assets/screenshot-home.jpg" alt="RunMail website — Email that works the way it should." width="612"></a><br>
   <b>Website</b> — <a href="https://runmail.io">runmail.io</a>
 </p>
 
 <table>
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://signup.runmail.io"><img src="assets/screenshot-signup.png" alt="RunMail sign-up — choose your free @runmail.io mailbox" width="290"></a><br>
+      <a href="https://signup.runmail.io"><img src="assets/screenshot-signup.jpg" alt="RunMail sign-up — choose your free @runmail.io mailbox" width="290"></a><br>
       <b>Create your mailbox</b><br><a href="https://signup.runmail.io">signup.runmail.io</a>
     </td>
     <td align="center" valign="top" width="50%">
-      <a href="https://webmail.runmail.io"><img src="assets/screenshot-webmail.png" alt="RunMail webmail sign-in page" width="265"></a><br>
+      <a href="https://webmail.runmail.io"><img src="assets/screenshot-webmail.jpg" alt="RunMail webmail sign-in page" width="265"></a><br>
       <b>Webmail</b><br><a href="https://webmail.runmail.io">webmail.runmail.io</a>
     </td>
   </tr>
