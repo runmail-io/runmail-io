@@ -33,16 +33,16 @@
 
 ## What you get
 
-| | |
+| Feature | Details |
 |---|---|
-| ✉️ **Your own address** | `you@runmail.io` — free at launch, with no credit card, phone number or waiting list |
-| 🖥️ **Modern webmail** | Mail, calendar, contacts and files in one place |
-| 🔌 **Works with your apps** | IMAP, SMTP, POP3, JMAP, CalDAV, CardDAV and WebDAV |
-| 🛡️ **Spam & phishing protection** | SPF, DKIM and DMARC |
-| 🔐 **Security on by default** | Encrypted connections everywhere, two-step sign-in and per-device app passwords |
-| 🚫 **No ads, no tracking** | No mailbox scanning — your mail is yours |
-| 💾 **Generous limits** | 2 GiB of storage per mailbox, attachments up to 50 MB |
-| 🌍 **41 languages** | The RunMail website and sign-up are available in 41 locales |
+| **Your own address** | `you@runmail.io` — free at launch, with no credit card, phone number or waiting list |
+| **Modern webmail** | Mail, calendar, contacts and files in one place |
+| **Works with your apps** | IMAP, SMTP, POP3, JMAP, CalDAV, CardDAV and WebDAV |
+| **Spam & phishing protection** | SPF, DKIM and DMARC |
+| **Security on by default** | Encrypted connections everywhere, two-step sign-in and per-device app passwords |
+| **No ads, no tracking** | No mailbox scanning — your mail is yours |
+| **Generous limits** | 2 GiB of storage per mailbox, attachments up to 50 MB |
+| **41 languages** | The RunMail website and sign-up are available in 41 locales |
 
 ## See it in action
 
@@ -88,9 +88,9 @@
 
 RunMail is a brand of **Oxygen LLP**, an independent limited liability partnership based in Chennai, India. Founded on 25 December 2026 and run by a small, independent team — not part of a large advertising or data business.
 
-- 🌐 Website: https://runmail.io
-- 📬 Email: support@runmail.io
-- 🛡️ Report a security issue: https://runmail.io/security
+- Website: https://runmail.io
+- Email: support@runmail.io
+- Security: https://runmail.io/security
 
 ---
 
