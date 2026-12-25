@@ -13,6 +13,16 @@
     <a href="https://runmail.io/security">Security</a> ·
     <a href="https://runmail.io/help">Help</a>
   </p>
+  <p>
+    <a href="https://runmail.io"><img alt="Website" src="https://img.shields.io/badge/website-runmail.io-1e3a8a?style=flat-square&labelColor=0a0a0a"></a>
+    <img alt="Plan: free at launch" src="https://img.shields.io/badge/plan-free%20at%20launch-16a34a?style=flat-square&labelColor=0a0a0a">
+    <img alt="Languages: 41 locales" src="https://img.shields.io/badge/languages-41%20locales-1e3a8a?style=flat-square&labelColor=0a0a0a">
+    <img alt="Storage: 2 GiB per mailbox" src="https://img.shields.io/badge/storage-2%20GiB%20%2F%20mailbox-1e3a8a?style=flat-square&labelColor=0a0a0a">
+    <img alt="Protocols: IMAP, SMTP, POP3, JMAP" src="https://img.shields.io/badge/protocols-IMAP%20%C2%B7%20SMTP%20%C2%B7%20POP3%20%C2%B7%20JMAP-1e3a8a?style=flat-square&labelColor=0a0a0a">
+  </p>
+  <a href="https://runmail.io">
+    <img src="assets/og-image.png" alt="RunMail — Run your Mail. Free private email · runmail.io" width="820">
+  </a>
 </div>
 
 ---
@@ -33,6 +43,23 @@
 | 🚫 **No ads, no tracking** | No mailbox scanning — your mail is yours |
 | 💾 **Generous limits** | 2 GiB of storage per mailbox, attachments up to 50 MB |
 | 🌍 **41 languages** | The RunMail website and sign-up are available in 41 locales |
+
+## See it in action
+
+<p align="center">
+  <a href="https://runmail.io"><img src="assets/screenshot-home.png" alt="RunMail website — Email that works the way it should." width="820"></a><br>
+  <sub><b>Website</b> — <a href="https://runmail.io">runmail.io</a></sub>
+</p>
+
+<p align="center">
+  <a href="https://signup.runmail.io"><img src="assets/screenshot-signup.png" alt="RunMail sign-up — choose your free @runmail.io mailbox" width="820"></a><br>
+  <sub><b>Create your mailbox</b> — <a href="https://signup.runmail.io">signup.runmail.io</a></sub>
+</p>
+
+<p align="center">
+  <a href="https://webmail.runmail.io"><img src="assets/screenshot-webmail.png" alt="RunMail webmail sign-in page" width="820"></a><br>
+  <sub><b>Webmail</b> — <a href="https://webmail.runmail.io">webmail.runmail.io</a></sub>
+</p>
 
 ## At a glance
 
