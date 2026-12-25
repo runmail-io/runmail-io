@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-logo-white.png?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-logo-black.png?v=2">
-    <img src="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-logo-black.png?v=2" alt="RunMail — Run your Mail" width="520">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-wordmark-white.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-wordmark-black.png">
+    <img src="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-wordmark-black.png" alt="RunMail — Run your Mail" width="520">
   </picture>
   <p><strong>Run your Mail.</strong></p>
   <p>Free, private email for everyone — your own <code>@runmail.io</code> address with modern webmail, calendar, contacts and files.</p>
