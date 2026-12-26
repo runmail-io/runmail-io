@@ -5,7 +5,7 @@
     <img src="https://raw.githubusercontent.com/runmail-io/runmail-io/main/assets/runmail-wordmark-black.png" alt="RunMail — Run your Mail" width="520">
   </picture>
   <p><strong>Run your Mail.</strong></p>
-  <p>Free, private email for everyone — your own <code>@runmail.io</code> address with modern webmail, calendar, contacts and files.</p>
+  <p>Free, private email for everyone — your own <code>@runmail.io</code> or <code>@runmail.cc</code> address with modern webmail, calendar, contacts and files.</p>
   <p>
     <a href="https://runmail.io"><strong>Website</strong></a> ·
     <a href="https://signup.runmail.io">Create a mailbox</a> ·
@@ -25,13 +25,14 @@
 
 ## What is RunMail?
 
-**RunMail** is a free, independent email service for everyday communication, run by **Oxygen LLP** in Chennai, India. It gives you an `@runmail.io` address with a modern webmail app for mail, calendar, contacts and files, plus standard protocols so it works in the mail apps you already use.
+**RunMail** is a free, independent email service for everyday communication, run by **Oxygen LLP** in Chennai, India. It gives you an `@runmail.io` or `@runmail.cc` address with a modern webmail app for mail, calendar, contacts and files, plus standard protocols so it works in the mail apps you already use.
 
 ## What you get
 
 | Feature | Details |
 |---|---|
-| **Your own address** | `you@runmail.io` — free at launch, no credit card, phone number or waiting list |
+| **Your own address** | `you@runmail.io` or `you@runmail.cc` — free at launch, no credit card, phone number or waiting list |
+| **Two email domains** | Pick `@runmail.io` or `@runmail.cc` when you sign up — each is its own separate mailbox |
 | **Modern webmail** | Mail, calendar, contacts and files in one place |
 | **Works with your apps** | IMAP, SMTP, POP3, JMAP, CalDAV, CardDAV and WebDAV |
 | **Email authentication** | SPF, DKIM and DMARC |
@@ -50,11 +51,11 @@
 <table>
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://signup.runmail.io"><img src="assets/screenshot-signup.jpg" alt="RunMail sign-up — choose your free @runmail.io mailbox" width="290"></a><br>
-      <b>Create your mailbox</b><br><a href="https://signup.runmail.io">signup.runmail.io</a>
+      <a href="https://signup.runmail.io"><img src="assets/screenshot-signup.jpg" alt="RunMail sign-up — create your free email with an @runmail.io or @runmail.cc address" width="290"></a><br>
+      <b>Create your mailbox</b> — @runmail.io or @runmail.cc<br><a href="https://signup.runmail.io">signup.runmail.io</a>
     </td>
     <td align="center" valign="top" width="50%">
-      <a href="https://webmail.runmail.io"><img src="assets/screenshot-webmail.jpg" alt="RunMail webmail sign-in page" width="265"></a><br>
+      <a href="https://webmail.runmail.io"><img src="assets/screenshot-webmail.jpg" alt="RunMail webmail sign-in page — Sign in to your account" width="265"></a><br>
       <b>Webmail</b><br><a href="https://webmail.runmail.io">webmail.runmail.io</a>
     </td>
   </tr>
